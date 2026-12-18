@@ -50,7 +50,7 @@ node checks-interests.cjs
 node checks-search.cjs
 ```
 
-The current `dist/data.json` is authoritative. `make_data.py` is an original data-generation script retained for reference; running it may overwrite newer content changes.
+`dist/data.json` is the single source of truth for subject and combination data. Edit it directly, then run the checks above. (The original `make_data.py` generator was removed in December 2026 because it was out of date and would overwrite newer content; it remains in the Git history if ever needed for reference.)
 
 `package_google.py` regenerates the optional Google Apps Script package. It contains asset URLs pointing to the original hosted website; review those URLs if changing hosting.
 
