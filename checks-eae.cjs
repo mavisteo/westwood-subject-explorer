@@ -14,6 +14,6 @@ check(`eaeChecks.ite.add(0);eaeRoute='poly';eaeDrafts.poly='a'.repeat(600);rende
 check(`eaeDrafts.poly+='b';renderEaeCounter();assert($('eae-draft-counter').textContent.includes('1 over the limit'));eaeRoute='ite';renderEaeGuide();assert.equal(eaeChecks.ite.size,1);assert($('eae-check-progress').textContent.includes('1 of 6'))`);
 check(`renderEaeShared();assert.equal(eaeAlumni.length,6);assert.equal(eaeAlumni.filter(p=>p.format==='PDF portfolio').length,4);assert($('eae-shared').innerHTML.includes('1M8mGd4wZMo5rkirS0IqGJf41f3TH8Owo'));assert($('eae-shared').innerHTML.includes('two weeks'))`);
 check(`assert(eaeDraftCount(eaeRoutes.ite.sample,'ite')<=100);assert(eaeDraftCount(eaeRoutes.poly.sample,'poly')<=600)`);
-const html=fs.readFileSync('dist/index.html','utf8');assert(html.includes('Early Admissions Process'));assert(html.indexOf('src="eae.js"')<html.indexOf('src="app.js"'));assert(!html.includes('id="saved"'));count++;
+const html=fs.readFileSync('dist/index.html','utf8');assert(html.includes('Early admissions (EAE)'));assert(html.indexOf('src="eae.js"')<html.indexOf('src="app.js"'));assert(!html.includes('id="saved"'));count++;
 const packaged=fs.readFileSync('google-apps-script/Student.html','utf8');assert(!packaged.includes('src="eae.js"'));assert(packaged.includes('function initEae()'));count++;
 console.log(count+' EAE navigation, anchor, draft-limit, escaping and packaging checks passed.');
