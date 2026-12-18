@@ -16,6 +16,7 @@ Open http://localhost:8000 in your browser. No build step or API key is required
 
 ## Website features
 
+- Home: start page that groups the guides by stage (Sec 2 subject choice, Sec 3 to 5 post-secondary planning) and points to counselling.
 - Explore my interests: guided G3/G2/G1 questions, CCA and interest matching, course recommendations, score sources and MOE CourseFinder links.
 
 - Subject options: subject profiles, combination builder, expandable subject descriptions, videos and FAQs.

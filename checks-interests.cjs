@@ -39,7 +39,7 @@ assert(baseline.matchScore>disliked.matchScore);assert(disliked.matchCautions.le
 assert(context.interestCcaHints('YFC').skills.includes('Problem-solving'));
 assert(!context.interestEscape('<img src=x onerror=alert(1)>').includes('<img'));
 for(const c of catalog.courses){assert(c.title&&c.skills&&c.about&&c.jobs&&c.progression&&c.topics.length);assert(c.url.startsWith('https://www.moe.gov.sg/coursefinder/coursedetail'));assert([2025,2026].includes(c.score.year));assert(c.score.aggregate);if(c.score.kind!=='unavailable')assert(Object.keys(c.score.values).length);assert(c.score.sourceUrl.startsWith('https://'));}
-const html=fs.readFileSync('dist/index.html','utf8'),app=fs.readFileSync('dist/app.js','utf8');assert(html.includes('id="tab-interests"')&&html.includes('id="panel-interests"'));assert(app.includes("'interests','subjects','postsecondary','eae','interview','links'"));
+const html=fs.readFileSync('dist/index.html','utf8'),app=fs.readFileSync('dist/app.js','utf8');assert(html.includes('id="tab-interests"')&&html.includes('id="panel-interests"'));assert(app.includes("'home','interests','subjects','postsecondary','eae','interview','links'"));
 console.log('39 level/area cases and 15 personalised scenarios passed: CCA specificity, career priority, subject dislikes, G3/G2/G1 filters, no filler, explanations, negation and 60 sourced records.');
 const suggested=context.interestSuggestedAreaIds({...fresh(),cca:'YFC',dream:'pilot',likes:['Physics','Elementary Math'],strengths:['Teamwork']},catalog);
 assert.deepEqual(Array.from(suggested),['engineering'],'weak broad areas should not be preselected just to fill three slots');
