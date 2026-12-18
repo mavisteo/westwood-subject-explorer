@@ -30,3 +30,8 @@ Actual website viewport captures (Media, Arts & Design and IT) and first-page PD
 
 - `dist/assets/interests-discovery.svg`: original vector illustration created for this Site, depicting two students exploring science, technology, arts and sport.
 - The decorative SVG icon set in `dist/interests.js` is original, matching the hero illustration. Graphics carry no admission or score information. Decorative icons are hidden from assistive technology; the hero image has descriptive alternative text.
+
+## School logos
+
+- Folder: `dist/assets/school-logos/` (25 files, named after each school's website domain; `-supplied` marks logos supplied rather than taken from the school site).
+- Copied unchanged on 18 December 2026 from the older hosted copy of this Site, where they were previously loaded from. No images were edited or resized.
